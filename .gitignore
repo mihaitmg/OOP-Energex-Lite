@@ -1,0 +1,7 @@
+target/
+output/
+!output/.gitkeep
+.idea/
+*.iml
+*.class
+.DS_Store
