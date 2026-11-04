@@ -12,6 +12,8 @@ public abstract class MarketTimePoint {
         this.interval = interval;
     }
 
+    public MarketTimePoint() {};
+
     public int getIntervalIndex() {
         return intervalIndex;
     }
