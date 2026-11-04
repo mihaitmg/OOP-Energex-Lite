@@ -1,0 +1,10 @@
+package opcom;
+
+public enum DataTypes {
+    DAM_PRICE,
+    DAM_PRICES_PREDICTION,
+    GRID_LOAD,
+    GRID_LOAD_PREDICTION,
+    IMBALANCE_PRICE,
+    IMBALANCE_VOLUME
+}
