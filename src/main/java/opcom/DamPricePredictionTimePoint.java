@@ -11,6 +11,10 @@ public class DamPricePredictionTimePoint extends MarketTimePoint {
         this.spikeProbability = spikeProbability;
     }
 
+    public DamPricePredictionTimePoint() {
+        super();
+    }
+
     public Double getPredictedPriceEurMwh() {
         return predictedPriceEurMwh;
     }

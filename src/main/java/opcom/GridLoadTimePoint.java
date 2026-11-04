@@ -11,6 +11,10 @@ public class GridLoadTimePoint extends MarketTimePoint {
         this.reservesRequiredMW = reservesRequiredMW;
     }
 
+    public GridLoadTimePoint() {
+        super();
+    };
+
     public Double getQuantity() {
         return quantity;
     }
