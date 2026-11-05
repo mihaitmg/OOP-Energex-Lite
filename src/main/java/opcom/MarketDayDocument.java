@@ -10,6 +10,7 @@ public class MarketDayDocument<T extends MarketTimePoint> {
     private String resolution;
     private String currencyUnit;
     private String priceMeasureUnit;
+    private String quantityMeasureUnit;
     private List<T> points = new ArrayList<>();
 
     public String getBiddingZoneDomain() {
@@ -34,6 +35,10 @@ public class MarketDayDocument<T extends MarketTimePoint> {
 
     public String getPriceMeasureUnit() {
         return priceMeasureUnit;
+    }
+
+    public String getQuantityMeasureUnit() {
+        return quantityMeasureUnit;
     }
 
     public List<T> getPoints() {
@@ -62,6 +67,10 @@ public class MarketDayDocument<T extends MarketTimePoint> {
 
     public void setPriceMeasureUnit(String priceMeasureUnit) {
         this.priceMeasureUnit = priceMeasureUnit;
+    }
+
+    public void setQuantityMeasureUnit(String quantityMeasureUnit) {
+        this.quantityMeasureUnit = quantityMeasureUnit;
     }
 
     public void setPoints(List<T> points) {
