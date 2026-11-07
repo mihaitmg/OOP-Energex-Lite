@@ -4,8 +4,8 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public abstract class MarketTimePoint {
-    private int intervalIndex;
     private String interval;
+    private int intervalIndex;
 
     public MarketTimePoint(int intervalIndex, String interval) {
         this.intervalIndex = intervalIndex;

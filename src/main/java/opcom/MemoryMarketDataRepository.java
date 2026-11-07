@@ -28,7 +28,7 @@ public class MemoryMarketDataRepository implements MarketDataRepository {
         TreeMap<String, MarketDayDocument<?>> dayMapping = storage.get(type);
         if (startDate.equals(endDate)) {
             MarketDayDocument<?> day = dayMapping.get(startDate);
-            return List.of(day);
+            return day != null ? List.of(day) : List.of();
         }
 
         return new ArrayList<>(dayMapping.subMap(startDate, true,
