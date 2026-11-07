@@ -4,6 +4,10 @@ public class GridLoadPredictionTimePoint extends MarketTimePoint {
     private Double quantity;
     private Double reservesRequiredMW;
 
+    public GridLoadPredictionTimePoint() {
+        super();
+    }
+
     public GridLoadPredictionTimePoint(int intervalIndex, String interval,
                                        Double quantity, Double reservesRequiredMW) {
         super(intervalIndex, interval);
