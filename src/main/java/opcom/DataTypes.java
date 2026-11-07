@@ -2,7 +2,7 @@ package opcom;
 
 public enum DataTypes {
     DAM_PRICE,
-    DAM_PRICES_PREDICTION,
+    DAM_PRICE_PREDICTION,
     GRID_LOAD,
     GRID_LOAD_PREDICTION,
     IMBALANCE_PRICE,
