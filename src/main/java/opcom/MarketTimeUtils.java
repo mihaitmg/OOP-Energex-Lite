@@ -25,7 +25,7 @@ public final class MarketTimeUtils {
     }
 
     public static int getIntervalIndex(String interval) {
-        String[] times = interval.split(" - ");
+        String[] times = interval.replace(" ", "").split("-");
         String[] startTime = times[0].split(":");
         String[] endTime = times[1].split(":");
 
