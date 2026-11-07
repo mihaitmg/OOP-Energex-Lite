@@ -1,7 +1,11 @@
 package opcom;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 public class GridLoadTimePoint extends MarketTimePoint {
     private Double quantity;
+
+    @JsonIgnore
     private Double reservesRequiredMW;
 
     public GridLoadTimePoint(int intervalIndex, String interval,
