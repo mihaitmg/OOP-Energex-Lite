@@ -5,9 +5,11 @@ import lombok.NoArgsConstructor;
 
 import java.util.List;
 
-/** Represents the top-level JSON object containing the commands array. */
+/**
+ * Represents the top-level JSON object containing the commands array.
+ */
 @Data
 @NoArgsConstructor
 public final class InputRoot {
-    private List<CommandInput> commands;
+  private List<CommandInput> commands;
 }

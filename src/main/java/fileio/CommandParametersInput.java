@@ -11,10 +11,10 @@ import java.util.List;
 @Data
 @NoArgsConstructor
 public final class CommandParametersInput {
-    private String clientTier;
-    private String dataType;
-    private String target;
-    private String start;
-    private String end;
-    private List<MarketDataInput> data;
+  private String clientTier;
+  private String dataType;
+  private String target;
+  private String start;
+  private String end;
+  private List<MarketDataInput> data;
 }

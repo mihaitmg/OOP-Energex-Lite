@@ -5,3 +5,6 @@ output/
 *.iml
 *.class
 .DS_Store
+*.zip
+*.tar
+*.gz

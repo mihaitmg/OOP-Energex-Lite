@@ -4,30 +4,30 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.Getter;
 
 public class DevmindResult {
-    @JsonProperty
-    private final String test;
+  @JsonProperty
+  private final String test;
 
-    @Getter
-    @JsonProperty
-    private final String status;
+  @Getter
+  @JsonProperty
+  private final String status;
 
-    @JsonProperty("test_score")
-    private final int testScore;
+  @JsonProperty("test_score")
+  private final int testScore;
 
-    public DevmindResult(String test, String status, int testScore) {
-        this.test = test;
-        this.status = status;
-        this.testScore = testScore;
+  public DevmindResult(final String test, final String status, final int testScore) {
+    this.test = test;
+    this.status = status;
+    this.testScore = testScore;
+  }
+
+  @Override
+  public String toString() {
+    final ObjectMapper mapper = new ObjectMapper();
+    try {
+      return mapper.writeValueAsString(this);
+    } catch (final JsonProcessingException e) {
+      return e.getMessage();
     }
-
-    @Override
-    public String toString() {
-        ObjectMapper mapper = new ObjectMapper();
-        try {
-            return mapper.writeValueAsString(this);
-        } catch (JsonProcessingException e) {
-            return e.getMessage();
-        }
-    }
+  }
 }
 

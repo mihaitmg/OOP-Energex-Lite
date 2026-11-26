@@ -3,14 +3,14 @@
  * You can define your own constants here or create separate files.
  */
 public final class CheckerConstants {
-    private CheckerConstants() {
-    }
+  private CheckerConstants() {
+  }
 
-    // checker constants
-    public static final Integer GIT_MINIMUM_COMMITS = 5;
-    public static final Integer GIT_POINTS = 5;
+  // checker constants
+  public static final Integer GIT_MINIMUM_COMMITS = 5;
+  public static final Integer GIT_POINTS = 5;
 
-    public static final Integer CHECKSTYLE_POINTS = 10;
-    public static final Integer MAXIMUM_ERROR_CHECKSTYLE = 30;
-    public static final Integer README_POINTS = 5;
+  public static final Integer CHECKSTYLE_POINTS = 10;
+  public static final Integer MAXIMUM_ERROR_CHECKSTYLE = 30;
+  public static final Integer README_POINTS = 5;
 }

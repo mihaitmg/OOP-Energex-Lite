@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 public final class CommandInput {
-    private String command;
-    private String timestamp;
-    private CommandParametersInput parameters;
+  private String command;
+  private String timestamp;
+  private CommandParametersInput parameters;
 }
