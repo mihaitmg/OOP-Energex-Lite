@@ -1,6 +1,11 @@
 package opcom;
 
 public final class DamPricePredictionTimePoint extends MarketTimePoint {
+  private static final double MIN_PRICE = -500.0;
+  private static final double MAX_PRICE = 4000.0;
+  private static final double MIN_PROB = 0.0;
+  private static final double MAX_PROB = 1.0;
+
   private Double predictedPriceEurMwh;
   private Double spikeProbability;
 
@@ -31,5 +36,29 @@ public final class DamPricePredictionTimePoint extends MarketTimePoint {
 
   public void setSpikeProbability(final Double spikeProbability) {
     this.spikeProbability = spikeProbability;
+  }
+
+  @Override
+  public String validate(final Double previousValue) {
+    if (predictedPriceEurMwh == null) {
+      return "PredictedPriceEurMwh is null; interval skipped.";
+    }
+    if (predictedPriceEurMwh < MIN_PRICE || predictedPriceEurMwh > MAX_PRICE) {
+      return "PredictedPriceEurMwh " + predictedPriceEurMwh
+              + " is outside the market range [-500, 4000] EUR/MWh; interval skipped.";
+    }
+    if (spikeProbability == null) {
+      return "SpikeProbability is null; interval skipped.";
+    }
+    if (spikeProbability < MIN_PROB || spikeProbability > MAX_PROB) {
+      return "SpikeProbability " + spikeProbability
+              + " is outside the valid range [0.0, 1.0]; interval skipped.";
+    }
+    return null;
+  }
+
+  @Override
+  public boolean hasData() {
+    return predictedPriceEurMwh != null && spikeProbability != null;
   }
 }

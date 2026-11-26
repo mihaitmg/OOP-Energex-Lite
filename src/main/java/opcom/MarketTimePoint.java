@@ -30,4 +30,17 @@ public abstract class MarketTimePoint {
   public final void setInterval(final String interval) {
     this.interval = interval;
   }
+
+  /**
+   * Validates the current time point against the market business logic
+   * @param previousValue prev valid value
+   * @return null if valid, or an appropirate warning message
+   */
+  public abstract String validate(Double previousValue);
+
+  /**
+   * Checks if this time point contains actual populated data
+   * @return true if populated and false otherwise
+   */
+  public abstract boolean hasData();
 }
