@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.ObjectWriter;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import fileio.InputLoader;
+import opcom.EnergexSim;
 import opcom.MarketDataRepository;
 import opcom.MemoryMarketDataRepository;
 
@@ -49,6 +50,9 @@ public final class Main {
      * output.add(objectNode);
      *
      */
+    final MarketDataRepository repository = new MemoryMarketDataRepository();
+    final EnergexSim simulator = new EnergexSim(repository, MAPPER);
+    simulator.run(inputLoader.getCommands(), output);
 
     final File outputFile = new File(outputPath);
     outputFile.getParentFile().mkdirs();
