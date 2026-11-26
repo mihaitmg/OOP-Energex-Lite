@@ -1,33 +1,35 @@
 package opcom;
 
-public class DamPricePredictionTimePoint extends MarketTimePoint {
-    private Double predictedPriceEurMwh;
-    private Double spikeProbability;
+public final class DamPricePredictionTimePoint extends MarketTimePoint {
+  private Double predictedPriceEurMwh;
+  private Double spikeProbability;
 
-    public DamPricePredictionTimePoint(int intervalIndex, String interval,
-                                       Double predictedPriceEurMwh, Double spikeProbability) {
-        super(intervalIndex, interval);
-        this.predictedPriceEurMwh = predictedPriceEurMwh;
-        this.spikeProbability = spikeProbability;
-    }
+  public DamPricePredictionTimePoint(final int intervalIndex,
+                                     final String interval,
+                                     final Double predictedPriceEurMwh,
+                                     final Double spikeProbability) {
+    super(intervalIndex, interval);
+    this.predictedPriceEurMwh = predictedPriceEurMwh;
+    this.spikeProbability = spikeProbability;
+  }
 
-    public DamPricePredictionTimePoint() {
-        super();
-    }
+  public DamPricePredictionTimePoint() {
+    super();
+  }
 
-    public Double getPredictedPriceEurMwh() {
-        return predictedPriceEurMwh;
-    }
+  public Double getPredictedPriceEurMwh() {
+    return predictedPriceEurMwh;
+  }
 
-    public Double getSpikeProbability() {
-        return spikeProbability;
-    }
+  public Double getSpikeProbability() {
+    return spikeProbability;
+  }
 
-    public void setPredictedPriceEurMwh(Double predictedPriceEurMwh) {
-        this.predictedPriceEurMwh = predictedPriceEurMwh;
-    }
+  public void setPredictedPriceEurMwh(final Double predictedPriceEurMwh) {
+    this.predictedPriceEurMwh = predictedPriceEurMwh;
+  }
 
-    public void setSpikeProbability(Double spikeProbability) {
-        this.spikeProbability = spikeProbability;
-    }
+  public void setSpikeProbability(final Double spikeProbability) {
+    this.spikeProbability = spikeProbability;
+  }
 }

@@ -2,36 +2,36 @@ package opcom;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
-public class GridLoadTimePoint extends MarketTimePoint {
-    private Double quantity;
+public final class GridLoadTimePoint extends MarketTimePoint {
+  private Double quantity;
 
-    @JsonIgnore
-    private Double reservesRequiredMW;
+  @JsonIgnore
+  private Double reservesRequiredMW;
 
-    public GridLoadTimePoint(int intervalIndex, String interval,
-                             Double quantity, Double reservesRequiredMW) {
-        super(intervalIndex, interval);
-        this.quantity = quantity;
-        this.reservesRequiredMW = reservesRequiredMW;
-    }
+  public GridLoadTimePoint(final int intervalIndex, final String interval,
+                           final Double quantity, final Double reservesRequiredMW) {
+    super(intervalIndex, interval);
+    this.quantity = quantity;
+    this.reservesRequiredMW = reservesRequiredMW;
+  }
 
-    public GridLoadTimePoint() {
-        super();
-    };
+  public GridLoadTimePoint() {
+    super();
+  }
 
-    public Double getQuantity() {
-        return quantity;
-    }
+  public Double getQuantity() {
+    return quantity;
+  }
 
-    public Double getReservesRequiredMW() {
-        return reservesRequiredMW;
-    }
+  public Double getReservesRequiredMW() {
+    return reservesRequiredMW;
+  }
 
-    public void setQuantity(Double quantity) {
-        this.quantity = quantity;
-    }
+  public void setQuantity(final Double quantity) {
+    this.quantity = quantity;
+  }
 
-    public void setReservesRequiredMW(Double reservesRequiredMW) {
-        this.reservesRequiredMW = reservesRequiredMW;
-    }
+  public void setReservesRequiredMW(final Double reservesRequiredMW) {
+    this.reservesRequiredMW = reservesRequiredMW;
+  }
 }
