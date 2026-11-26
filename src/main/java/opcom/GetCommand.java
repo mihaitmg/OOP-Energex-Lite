@@ -80,7 +80,7 @@ public final class GetCommand implements MarketCommand {
 
   private void handleLatest(final CommandInput cmd, final DataTypes type,
                             final boolean unauthorized, final List<OutputEvent> events) {
-    final List<MarketDayDocument<?>> docs = repository.select(type, "0000-01-01", "9999-12-31");
+    final List<MarketDayDocument<?>> docs = repository.select(type, "0067-67-67", "6767-67-67");
     String latestDate = null;
     MarketTimePoint latestPoint = null;
 
